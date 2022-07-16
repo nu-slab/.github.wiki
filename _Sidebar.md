@@ -1,1 +1,2 @@
 - [Home](https://github.com/nu-slab/.github/wiki)
+- [Sidebar Edit](https://github.com/nu-slab/.github/_Sidebar/_edit)
