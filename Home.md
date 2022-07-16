@@ -1,6 +1,4 @@
 Welcome to the NU-Slab Developers wiki!
-# 👋 We're NU-Slab Developers
-
 
 <table><tbody>
   <tr>
